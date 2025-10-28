@@ -1,0 +1,105 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+  font-family: Arial, sans-serif;     /* Fuente del texto en toda la página */
+  margin: 0;                         /* Quita el espacio blanco del borde del navegador */
+  background-color: #f4f4f4;          /* Color de fondo general de la página */
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;                      /* Logo y bloque derecho en la misma línea */
+  justify-content: space-between;     /* Los separa (logo a la izquierda, botón/menú a la derecha) */
+  align-items: flex-start;            /* 🔹 Alinea todo arriba */
+  background-color: #333;             /* Fondo oscuro */
+  color: white;                       /* Texto blanco */
+  padding: 10px 20px; 
+  position: relative;                /* Espacio interno */
+}
+
+/* Logo */
+header img {
+  width: 80px;                        /* Tamaño del logo */
+  border-radius: 50%;                 /* Logo redondeado */
+}
+
+/* 🔹 Parte derecha (botón arriba, menú abajo) */
+.lado-derecho {
+  display: flex;                      /* Usa flexbox */
+  flex-direction: column;             /* 🔹 Pone el botón arriba y el menú debajo */
+  align-items: flex-end;              /* 🔹 Todo alineado a la derecha */
+  gap: 20px;                          /* 🔹 Espacio entre el botón y el menú */
+  margin-right:10px;
+}
+
+/* 🔸 Botón de inicio de sesión */
+.btn-login {
+  background-color: #ff9d00ee;        /* Fondo naranja */
+  border: none;                       /* Sin borde */
+  color: white;                       /* Texto del botón */
+  padding: 8px 12px;                  /* Tamaño interno */
+  border-radius: 40px;                /* Bordes redondeados */
+  cursor: pointer;                   /* Cambia el cursor al pasar */
+  align-self: flex-end;              /* 🔹 Este truco lo mueve sin arrastrar el menú */
+  margin-right: 40px;                  /* 🔹 Ajusta más a la derecha */
+  transform: translateX(740px);  /* 🔹 Mueve el botón 30px más a la derecha */
+}
+
+.btn-login:hover {
+  background-color: #ffb733;          /* Más claro al pasar el mouse */
+}
+
+/* 🔸 Menú horizontal */
+nav {
+  display: flex;                      /* 🔹 Coloca los enlaces en fila (horizontal) */
+  gap: 200px;                          /* Espacio entre cada enlace */
+}
+
+nav a {
+  color: white;                       /* Texto blanco */
+  text-decoration: none;              /* Quita el subrayado */
+  font-weight: bold;                  /* Texto en negrita */
+}
+
+nav a:hover {
+  color: #ff9d00ee;                   /* Cambia el color al pasar el mouse */
+}
+
+/* ===== CONTENEDOR ===== */
+.contenedor {
+  padding: 40px;                      /* Espacio interno del contenedor */
+  display: flex;                      /* Activa flexbox para organizar los bloques */
+  flex-direction: column;             /* Coloca los bloques uno debajo del otro (columna) */
+  gap: 30px;                          /* Espacio entre cada bloque (puedes cambiarlo) */
+}
+
+/* Cada bloque de imagen + descripción */
+.bloque {
+  display: flex;                      /* Coloca imagen y texto en la misma línea */
+  align-items: center;                /* Centra verticalmente la imagen y el texto */
+  background-color: white;            /* Fondo blanco de cada bloque */
+  border-radius: 10px;                /* Bordes redondeados del bloque */
+  padding: 20px;                      /* Espacio interno dentro del bloque */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Sombra suave para dar efecto elevado */
+  gap: 20px;                          /* Espacio entre la imagen y el texto */
+}
+
+/* Imagen dentro del bloque */
+.bloque img {
+  width: 250px;                       /* Ancho de la imagen (puedes modificarlo) */
+  height: auto;                       /* Mantiene la proporción original de la imagen */
+  border-radius: 10px;                /* Bordes redondeados de la imagen */
+}
+
+/* Descripción del bloque */
+.descripcion {
+  max-width: 60%;                     /* Ancho máximo del texto (para que no se extienda demasiado) */
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #333;             /* Color de fondo oscuro del pie de página */
+  color: white;                       /* Color del texto del footer */
+  text-align: center;                 /* Centra el texto del footer */
+  padding: 15px;                      /* Espacio interno del footer */
+}
+
